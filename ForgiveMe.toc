@@ -1,0 +1,9 @@
+## Interface: 11200
+## Title: ForgiveMe
+## Author: Elesion
+## Version: 0.2
+## Notes: Automatically use Warmth of Forgiveness at low mana via /run ForgiveMe(missingMana)
+## DefaultState: Disabled
+## LoadOnDemand: 0
+
+ForgiveMe.lua
